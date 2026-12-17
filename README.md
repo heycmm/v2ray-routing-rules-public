@@ -1,41 +1,46 @@
-# V2Ray routing rules
+# V2Ray / Mihomo 分流规则
 
-社区分流规则和独立的 Google Antigravity 规则。仓库不提供代理服务器、登录信息或完整订阅。
-
-## Antigravity 专项
-
-以下轻量用法仍支持 Mihomo 和 V2Ray/Xray，只导出 Antigravity 专项规则。
-
-- `core.list`: the ordinary client endpoints.
-- `enterprise.list`: opt-in additional endpoints for enterprise installations.
-- `rules.py`: export rules without modifying your existing configuration.
-
-```sh
-python3 rules.py mihomo --target PROXY
-python3 rules.py v2ray --target proxy
-python3 rules.py v2ray --target proxy --enterprise --config config.json > candidate.json
-```
-
-Use an existing policy group or outbound tag. Check the generated configuration with your client before applying it. Existing configuration is read only; write the result to a separate file.
+- [`rules.md`](rules.md)（[纯文本](https://raw.githubusercontent.com/heycmm/v2ray-routing-rules-public/main/rules.md)）：社区维护的 Mihomo / OpenClash 规则，含可选 PlayStation 前置组。
+- [`core.list`](core.list) 和 [`enterprise.list`](enterprise.list)：独立的 Google Antigravity 专项，支持 Mihomo、V2Ray 和 Xray。
+- [`SOURCES.md`](SOURCES.md)：来源和上游数据入口。不提供代理节点、凭据和完整订阅。
 
 ## Mihomo / OpenClash
 
-- 直接查看 [rules.md](rules.md)，也可打开 [纯文本版](https://raw.githubusercontent.com/heycmm/v2ray-routing-rules-public/main/rules.md)。
-- 用 Python 3.10+ 导出片段：`python3 export_mihomo.py > rules.yaml`。加 `--playstation` 可将可选规则放在最前面。导出会略过停用的规则，并去掉供 Halo 同步使用的 ID 和排序注释。
-- 将片段里的 `rules:` 合进自己的候选配置；不要覆盖 `proxies`、`proxy-groups` 或 DNS，也不要把它配置为 `rule-providers`。全量片段不能直接导入 V2Ray/Xray。
-- 规则引用的策略组见下表。同名组可直接用；其他组名请先映射。两条 `GEOIP,CN` 规则需要 Mihomo 能读取 GeoIP 数据。
+需要 Python 3.10 或更新版本。
 
-| 用途 | 此文件引用的目标 |
+```sh
+git clone https://github.com/heycmm/v2ray-routing-rules-public.git
+cd v2ray-routing-rules-public
+python3 export_mihomo.py > rules.generated.yaml
+# 自己的配置已有 PlayStation 策略组时可用：
+python3 export_mihomo.py --playstation > rules-ps.generated.yaml
+```
+
+把片段的 `rules:` 合到候选配置，保留已有的 `proxies`、`proxy-groups` 和 DNS。它不是 `rule-providers` 文件，也不能直接导入 V2Ray/Xray。导出会略过停用行，并去掉基础规则的稳定 ID 和排序注释。规则从上往下取首个匹配，末尾的 `MATCH` 是兜底。
+
+| 用途 | 配置中需要同名或映射的策略组 |
 | --- | --- |
 | 直连与拦截 | `🎯 全球直连`、`🛑 全球拦截` |
 | 默认代理与兜底 | `🔰 节点选择`、`🐟 漏网之鱼` |
 | 媒体、平台与应用 | `🌍 国外媒体`、`🌏 国内媒体`、`🎥 NETFLIX`、`📲 电报信息`、`📲 Steam`、`Ⓜ️ 微软服务`、`🍎 苹果服务` |
 | PlayStation 可选 | `PlayStation`（下载域使用内置 `DIRECT`） |
 
-切换前运行 `mihomo -t -f candidate.yaml`（这里用合并后的完整候选配置）。保留旧配置，以便对比命中结果。
+`GEOIP,CN` 需要可用的 GeoIP 数据。可按需从 [Loyalsoldier 发布页](https://github.com/Loyalsoldier/v2ray-rules-dat/releases) 独立获取 GeoIP/GeoSite；本仓库不打包这些文件。切换前运行 `mihomo -t -f candidate.yaml` 检查合并后的完整配置，并用新连接核对命中规则。
 
-欢迎 [开 PR](https://github.com/heycmm/v2ray-routing-rules-public/compare)；先读 [贡献说明](CONTRIBUTING.md)。本仓库的自有规则及代码由 heycmm 以 [MIT](LICENSE) 发布。上游数据单独获取，见 [SOURCES.md](SOURCES.md)。
+## Google Antigravity：Mihomo / V2Ray / Xray
 
-## Optional base datasets
+普通客户端用 `core.list`；企业区域与 mTLS 端点通过 `--enterprise` 加入。把示例中的 `PROXY` 或 `proxy` 换成已有策略组名或出站标签。脚本只读取原配置。
 
-Use [Loyalsoldier v2ray-rules-dat releases](https://github.com/Loyalsoldier/v2ray-rules-dat/releases) separately for GeoIP/GeoSite. No upstream files are bundled. Keep the application-specific rules ahead of broader matching rules, and keep your existing local-network exceptions.
+```sh
+python3 rules.py mihomo --target PROXY
+python3 rules.py v2ray --target proxy
+python3 rules.py v2ray --target proxy --enterprise --config config.json > candidate.json
+xray run -test -c candidate.json
+# 使用 V2Fly 时：v2ray test -c candidate.json
+```
+
+## 一起维护
+
+直接修改 [`rules.md`](rules.md)，按[贡献说明](CONTRIBUTING.md)验证后[提 PR](https://github.com/heycmm/v2ray-routing-rules-public/compare)。基础规则末尾的 `# halo:ID:排序值` 为同步工具所用；修改时保留原 ID，停用用 `# -`，不要删行。排序值相同按 ID 升序。PlayStation 区块不使用该注释。不要将个人环境配置、内部规则或凭据提交到公开仓库。
+
+项目自有规则和代码由 heycmm 以 [MIT](LICENSE) 发布。第三方数据及来源适用各自许可。
