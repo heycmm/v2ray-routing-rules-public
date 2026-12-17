@@ -9397,7 +9397,7 @@ rules:
   - DOMAIN-SUFFIX,pstatic.net,📲 Steam # halo:9345:9345
   - DOMAIN-SUFFIX,suno.ai,📲 Steam # halo:9346:9346
   - DOMAIN-SUFFIX,wmsjsteam.com,📲 Steam # halo:9347:9347
-  - DOMAIN-SUFFIX,chatgpt.com,📲 Steam # halo:9348:9348
+  # - DOMAIN-SUFFIX,chatgpt.com,📲 Steam # halo:9348:9348
   - DOMAIN-SUFFIX,archive.turnkeylinux.org,📲 Steam # halo:9349:9349
   - DOMAIN-KEYWORD,steambroadcast,📲 Steam # halo:9350:9350
   - DOMAIN-KEYWORD,steamstore,📲 Steam # halo:9351:9351
@@ -9410,10 +9410,10 @@ rules:
   - DOMAIN-KEYWORD,x.com,📲 Steam # halo:9358:9358
   - DOMAIN-KEYWORD,whatsapp,📲 Steam # halo:9359:9359
   - DOMAIN-KEYWORD,webtoons,📲 Steam # halo:9360:9360
-  - DOMAIN-KEYWORD,openai,📲 Steam # halo:9361:9361
-  - DOMAIN-KEYWORD,chatgpt,📲 Steam # halo:9362:9362
+  # - DOMAIN-KEYWORD,openai,📲 Steam # halo:9361:9361
+  # - DOMAIN-KEYWORD,chatgpt,📲 Steam # halo:9362:9362
   - DOMAIN-KEYWORD,huggingface,📲 Steam # halo:9363:9363
-  - DOMAIN-SUFFIX,chatgpt.com,📲 Steam # halo:9364:9364
+  # - DOMAIN-SUFFIX,chatgpt.com,📲 Steam # halo:9364:9364
   - DOMAIN-SUFFIX,gstatic.com,📲 Steam # halo:9365:9365
   - DOMAIN-SUFFIX,vercel.app,📲 Steam # halo:9366:9366
   - DOMAIN-SUFFIX,huggingface.co,📲 Steam # halo:9367:9367
