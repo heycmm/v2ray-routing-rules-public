@@ -6,4 +6,9 @@ The domain names are routing facts from the service's publicly documented networ
 - [Google Cloud Antigravity deployment guidance](https://docs.cloud.google.com/docs/security/compliance/deploy-antigravity-us-public-sector): client behavior and optional auto-updater host.
 - [Google Antigravity extension listing](https://marketplace.visualstudio.com/items?itemName=google.google-antigravity): editor integration context.
 
-Excluded from this first release: the full Halo catalog, cross-service and deployment-specific rules, private Git history, personal configuration, credentials, and third-party code or lists with unverified redistribution terms. No software license is granted by this review artifact. Before publishing, confirm the copyright owner and chosen license for the project's own code and authored rules.
+## 全量规则与外部数据
+
+- [rules.md](rules.md) 收录由 heycmm 授权 MIT 的自有规则。分流动作、书写方式和优先级由本项目维护。规则中使用厂商公开的接口或主机名不代表本项目包含其文档或规则集。
+- 补充主机名的来源包括 [OpenAI 官方网络说明](https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps)、[Cursor 登录说明](https://cursor.com/help/troubleshooting/sign-in-domains)、[Tripo 开发文档](https://developers.tripo3d.ai/en/docs/introduction)、[Google Registry RDAP](https://pubapi.registry.google/rdap/domain/c.gle) 和 [Google Forms 分享说明](https://support.google.com/docs/answer/2839588)。
+- 外部规则集单独使用：[V2Fly 的 TikTok 数据](https://github.com/v2fly/domain-list-community/blob/master/data/tiktok)（[MIT 许可](https://github.com/v2fly/domain-list-community/blob/master/LICENSE)）和 [MetaCubeX 的 Anthropic 数据](https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/anthropic.list)（[仓库许可](https://github.com/MetaCubeX/meta-rules-dat/blob/master/LICENSE)）均未随本仓库发布。
+- GeoIP / GeoSite 数据可按客户端要求另取 [Loyalsoldier 发版](https://github.com/Loyalsoldier/v2ray-rules-dat/releases) 或 [MetaCubeX 发版](https://github.com/MetaCubeX/meta-rules-dat/releases)。本仓库不包含或自动下载这些文件。
