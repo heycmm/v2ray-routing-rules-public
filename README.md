@@ -21,7 +21,7 @@ Use an existing policy group or outbound tag. Check the generated configuration 
 ## Mihomo / OpenClash
 
 - 直接查看 [rules.md](rules.md)，也可打开 [纯文本版](https://raw.githubusercontent.com/heycmm/v2ray-routing-rules-public/main/rules.md)。
-- 用 Python 3.10+ 导出片段：`python3 export_mihomo.py > rules.yaml`。加 `--playstation` 可将可选规则放在最前面。
+- 用 Python 3.10+ 导出片段：`python3 export_mihomo.py > rules.yaml`。加 `--playstation` 可将可选规则放在最前面。导出会略过停用的规则，并去掉供 Halo 同步使用的 ID 和排序注释。
 - 将片段里的 `rules:` 合进自己的候选配置；不要覆盖 `proxies`、`proxy-groups` 或 DNS，也不要把它配置为 `rule-providers`。全量片段不能直接导入 V2Ray/Xray。
 - 规则引用的策略组见下表。同名组可直接用；其他组名请先映射。两条 `GEOIP,CN` 规则需要 Mihomo 能读取 GeoIP 数据。
 
