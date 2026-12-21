@@ -39,6 +39,7 @@ rules:
   - DOMAIN,forms.gle,🔰 节点选择 # halo:10044:-83
   - DOMAIN,goo.gl,🔰 节点选择 # halo:10045:-82
   - DOMAIN,maps.app.goo.gl,🔰 节点选择 # halo:10046:-81
+  - DOMAIN-SUFFIX,ldstatic.com,🔰 节点选择 # halo:10050:-80
   - DOMAIN-SUFFIX,local,🎯 全球直连 # halo:1:1
   - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve # halo:2:2
   - IP-CIDR,10.0.0.0/8,🎯 全球直连,no-resolve # halo:3:3
@@ -378,6 +379,7 @@ rules:
   - DOMAIN-SUFFIX,msga.ptqy.gitv.tv,🛑 全球拦截 # halo:323:323
   - DOMAIN-SUFFIX,njwxh.com,🛑 全球拦截 # halo:324:324
   - DOMAIN-SUFFIX,nl.rcd.ptqy.gitv.tv,🛑 全球拦截 # halo:325:325
+  - DOMAIN,t.co,🔰 节点选择 # halo:10049:325
   - DOMAIN-SUFFIX,n-st.vip.com,🛑 全球拦截 # halo:326:326
   - DOMAIN-SUFFIX,pb.bi.gitv.tv,🛑 全球拦截 # halo:327:327
   - DOMAIN-SUFFIX,pop.uusee.com,🛑 全球拦截 # halo:328:328
