@@ -1,5 +1,16 @@
 # V2Ray / Mihomo 分流规则
 
+## 相关仓库索引
+
+| 仓库 | 用途 |
+| --- | --- |
+| [baseport](https://github.com/heycmm/baseport) | 后端、管理 API、V2Proxy 控制面与发布流水线 |
+| [baseport-admin](https://github.com/heycmm/baseport-admin) | 管理端前端（构建后嵌入后端镜像） |
+| [baseport-node-agent](https://github.com/heycmm/baseport-node-agent) | 新版节点 Agent（当前 v0.1 只读 shadow） |
+| [v2ray-routing-rules](https://github.com/heycmm/v2ray-routing-rules) | Halo/V2Proxy 私有规则维护库 |
+| [v2ray-routing-rules-public](https://github.com/heycmm/v2ray-routing-rules-public) | 社区公开规则源 |
+
+
 - [`rules.md`](rules.md)（[纯文本](https://raw.githubusercontent.com/heycmm/v2ray-routing-rules-public/main/rules.md)）：社区维护的 Mihomo / OpenClash 规则，含可选 PlayStation 前置组。
 - [`core.list`](core.list) 和 [`enterprise.list`](enterprise.list)：独立的 Google Antigravity 专项，支持 Mihomo、V2Ray 和 Xray。
 - [`SOURCES.md`](SOURCES.md)：来源和上游数据入口。不提供代理节点、凭据和完整订阅。
