@@ -9404,31 +9404,31 @@ rules:
   - DOMAIN-SUFFIX,fbsbx.com,🔰 节点选择 # halo:9701:9349
   - DOMAIN-SUFFIX,whatsapp.com,🔰 节点选择 # halo:9711:9349
   - DOMAIN-SUFFIX,whatsapp.net,🔰 节点选择 # halo:9712:9349
-  - DOMAIN-SUFFIX,meta.com,🔰 节点选择 # halo:10051:9349
-  - DOMAIN-SUFFIX,atmeta.com,🔰 节点选择 # halo:10052:9349
-  - DOMAIN-SUFFIX,facebook.com,🔰 节点选择 # halo:10053:9349
-  - DOMAIN-SUFFIX,facebook.net,🔰 节点选择 # halo:10054:9349
-  - DOMAIN-SUFFIX,facebookconnect.com,🔰 节点选择 # halo:10055:9349
-  - DOMAIN-SUFFIX,fbcdn.com,🔰 节点选择 # halo:10056:9349
-  - DOMAIN-SUFFIX,fbsbx.net,🔰 节点选择 # halo:10057:9349
-  - DOMAIN-SUFFIX,tfbnw.net,🔰 节点选择 # halo:10058:9349
-  - DOMAIN-SUFFIX,facebook-hardware.com,🔰 节点选择 # halo:10059:9349
-  - DOMAIN-SUFFIX,fb.gg,🔰 节点选择 # halo:10060:9349
-  - DOMAIN,fbcdn-a.akamaihd.net,🔰 节点选择 # halo:10061:9349
-  - DOMAIN-SUFFIX,ig.me,🔰 节点选择 # halo:10062:9349
-  - DOMAIN-SUFFIX,igcdn.com,🔰 节点选择 # halo:10063:9349
-  - DOMAIN-SUFFIX,igtv.com,🔰 节点选择 # halo:10064:9349
-  - DOMAIN-SUFFIX,fbmessenger.com,🔰 节点选择 # halo:10065:9349
-  - DOMAIN-SUFFIX,threads.com,🔰 节点选择 # halo:10066:9349
-  - DOMAIN-SUFFIX,threads.net,🔰 节点选择 # halo:10067:9349
-  - DOMAIN-SUFFIX,wa.me,🔰 节点选择 # halo:10068:9349
-  - DOMAIN-SUFFIX,llama.com,🔰 节点选择 # halo:10069:9349
-  - DOMAIN-SUFFIX,metaaiusercontent.com,🔰 节点选择 # halo:10070:9349
-  - DOMAIN-SUFFIX,metaaivm.com,🔰 节点选择 # halo:10071:9349
-  - DOMAIN-SUFFIX,vibes.ai,🔰 节点选择 # halo:10072:9349
-  - DOMAIN-SUFFIX,ocul.us,🔰 节点选择 # halo:10073:9349
-  - DOMAIN-SUFFIX,oculusvr.com,🔰 节点选择 # halo:10074:9349
-  - DOMAIN-SUFFIX,oculusforbusiness.com,🔰 节点选择 # halo:10075:9349
+  - DOMAIN-SUFFIX,meta.com,🔰 节点选择 # halo:20000:9349
+  - DOMAIN-SUFFIX,atmeta.com,🔰 节点选择 # halo:20001:9349
+  - DOMAIN-SUFFIX,facebook.com,🔰 节点选择 # halo:20002:9349
+  - DOMAIN-SUFFIX,facebook.net,🔰 节点选择 # halo:20003:9349
+  - DOMAIN-SUFFIX,facebookconnect.com,🔰 节点选择 # halo:20004:9349
+  - DOMAIN-SUFFIX,fbcdn.com,🔰 节点选择 # halo:20005:9349
+  - DOMAIN-SUFFIX,fbsbx.net,🔰 节点选择 # halo:20006:9349
+  - DOMAIN-SUFFIX,tfbnw.net,🔰 节点选择 # halo:20007:9349
+  - DOMAIN-SUFFIX,facebook-hardware.com,🔰 节点选择 # halo:20008:9349
+  - DOMAIN-SUFFIX,fb.gg,🔰 节点选择 # halo:20009:9349
+  - DOMAIN,fbcdn-a.akamaihd.net,🔰 节点选择 # halo:20010:9349
+  - DOMAIN-SUFFIX,ig.me,🔰 节点选择 # halo:20011:9349
+  - DOMAIN-SUFFIX,igcdn.com,🔰 节点选择 # halo:20012:9349
+  - DOMAIN-SUFFIX,igtv.com,🔰 节点选择 # halo:20013:9349
+  - DOMAIN-SUFFIX,fbmessenger.com,🔰 节点选择 # halo:20014:9349
+  - DOMAIN-SUFFIX,threads.com,🔰 节点选择 # halo:20015:9349
+  - DOMAIN-SUFFIX,threads.net,🔰 节点选择 # halo:20016:9349
+  - DOMAIN-SUFFIX,wa.me,🔰 节点选择 # halo:20017:9349
+  - DOMAIN-SUFFIX,llama.com,🔰 节点选择 # halo:20018:9349
+  - DOMAIN-SUFFIX,metaaiusercontent.com,🔰 节点选择 # halo:20019:9349
+  - DOMAIN-SUFFIX,metaaivm.com,🔰 节点选择 # halo:20020:9349
+  - DOMAIN-SUFFIX,vibes.ai,🔰 节点选择 # halo:20021:9349
+  - DOMAIN-SUFFIX,ocul.us,🔰 节点选择 # halo:20022:9349
+  - DOMAIN-SUFFIX,oculusvr.com,🔰 节点选择 # halo:20023:9349
+  - DOMAIN-SUFFIX,oculusforbusiness.com,🔰 节点选择 # halo:20024:9349
   - DOMAIN-KEYWORD,steambroadcast,📲 Steam # halo:9350:9350
   - DOMAIN-KEYWORD,steamstore,📲 Steam # halo:9351:9351
   - DOMAIN-KEYWORD,steamuserimages,📲 Steam # halo:9352:9352
