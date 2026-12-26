@@ -29,6 +29,8 @@ rules:
   - DOMAIN,storage.googleapis.com,🔰 节点选择 # halo:10023:-190
   - DOMAIN,antigravity.google.com,🔰 节点选择 # halo:10047:-189
   - DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app,🔰 节点选择 # halo:10048:-188
+  - DOMAIN,www.gstatic.com,🔰 节点选择 # halo:20100:-187
+  - DOMAIN,fonts.gstatic.com,🔰 节点选择 # halo:20101:-186
   - DOMAIN-SUFFIX,tripo3d.ai,🔰 节点选择 # halo:10037:-90
   - DOMAIN-SUFFIX,rg1.data.tripo3d.com,🔰 节点选择 # halo:10038:-89
   - DOMAIN,tripo-community-public.s3.us-west-2.amazonaws.com,🔰 节点选择 # halo:10039:-88
