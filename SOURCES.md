@@ -5,6 +5,8 @@ The domain names are routing facts from the service's publicly documented networ
 - [Google Antigravity enterprise networking](https://antigravity.google/docs/enterprise/#network-allowlists-and-mtls-endpoints): the separately selectable enterprise endpoints and client networking context.
 - [Google Cloud Antigravity deployment guidance](https://docs.cloud.google.com/docs/security/compliance/deploy-antigravity-us-public-sector): client behavior and optional auto-updater host.
 - [Google Antigravity extension listing](https://marketplace.visualstudio.com/items?itemName=google.google-antigravity): editor integration context.
+- The signed-out [Antigravity web app](https://antigravity.google.com/) loads JavaScript from `www.gstatic.com` and references `fonts.googleapis.com` and `fonts.gstatic.com`. These are shared Google hosts. Matching exact names leaves unrelated subdomains and the `csi.gstatic.com` block unchanged.
+- [Remote Control](https://antigravity.google/docs/remote-control/) uses WebRTC for paired hosts. The desktop client references `stun.l.google.com`. An explicit domain rule in the standalone list covers hostname-based requests only.
 
 ## 全量规则与外部数据
 

@@ -1,4 +1,4 @@
-# Google Antigravity for VS Code: sign-in, model APIs, and CLI updates.
+# Google Antigravity sign-in, model APIs, web assets, remote control and CLI updates.
 DOMAIN-SUFFIX,antigravity.google
 DOMAIN,accounts.google.com
 DOMAIN,oauth2.googleapis.com
@@ -12,3 +12,7 @@ DOMAIN,edgedl.me.gvt1.com
 DOMAIN,storage.googleapis.com
 DOMAIN,antigravity.google.com
 DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+DOMAIN,www.gstatic.com
+DOMAIN,fonts.googleapis.com
+DOMAIN,fonts.gstatic.com
+DOMAIN,stun.l.google.com
