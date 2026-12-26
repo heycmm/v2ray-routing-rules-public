@@ -31,6 +31,23 @@ rules:
   - DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app,🔰 节点选择 # halo:10048:-188
   - DOMAIN,www.gstatic.com,🔰 节点选择 # halo:20100:-187
   - DOMAIN,fonts.gstatic.com,🔰 节点选择 # halo:20101:-186
+  - DOMAIN,auth.cloud.google,🔰 节点选择 # halo:20200:-185
+  - DOMAIN,identitytoolkit.googleapis.com,🔰 节点选择 # halo:20201:-185
+  - DOMAIN,securetoken.googleapis.com,🔰 节点选择 # halo:20202:-185
+  - DOMAIN,clientaicode.googleapis.com,🔰 节点选择 # halo:20203:-185
+  - DOMAIN,fonts.googleapis.com,🔰 节点选择 # halo:20204:-185
+  - DOMAIN,ssl.gstatic.com,🔰 节点选择 # halo:20205:-185
+  - DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app,🔰 节点选择 # halo:20206:-185
+  - DOMAIN,antigravity-ide-auto-updater-974169037036.us-central1.run.app,🔰 节点选择 # halo:20207:-185
+  - DOMAIN,remotedesktop.google.com,🔰 节点选择 # halo:20208:-185
+  - DOMAIN,remotedesktop-pa.googleapis.com,🔰 节点选择 # halo:20209:-185
+  - DOMAIN,instantmessaging-pa.googleapis.com,🔰 节点选择 # halo:20210:-185
+  - DOMAIN,instantmessaging-pa.clients6.google.com,🔰 节点选择 # halo:20211:-185
+  - DOMAIN,stun.l.google.com,🔰 节点选择 # halo:20212:-185
+  - DOMAIN,stun1.l.google.com,🔰 节点选择 # halo:20213:-185
+  - DOMAIN,stun2.l.google.com,🔰 节点选择 # halo:20214:-185
+  - DOMAIN,stun3.l.google.com,🔰 节点选择 # halo:20215:-185
+  - DOMAIN,stun4.l.google.com,🔰 节点选择 # halo:20216:-185
   - DOMAIN-SUFFIX,tripo3d.ai,🔰 节点选择 # halo:10037:-90
   - DOMAIN-SUFFIX,rg1.data.tripo3d.com,🔰 节点选择 # halo:10038:-89
   - DOMAIN,tripo-community-public.s3.us-west-2.amazonaws.com,🔰 节点选择 # halo:10039:-88
@@ -84,6 +101,13 @@ rules:
   - DOMAIN-SUFFIX,akadns.net,Ⓜ️ 微软服务 # halo:26:26
   - DOMAIN-SUFFIX,aspnetcdn.com,Ⓜ️ 微软服务 # halo:27:27
   - DOMAIN-SUFFIX,assets-yammer.com,Ⓜ️ 微软服务 # halo:28:28
+  - DOMAIN,production-copilot-host.webpubsub.azure.com,🔰 节点选择 # halo:20310:28
+  - DOMAIN,production-copilot-host-centralus.webpubsub.azure.com,🔰 节点选择 # halo:20311:28
+  - DOMAIN,production-copilot-host-centralus-02.webpubsub.azure.com,🔰 节点选择 # halo:20312:28
+  - DOMAIN,production-copilot-host-westus.webpubsub.azure.com,🔰 节点选择 # halo:20313:28
+  - DOMAIN,production-copilot-host-westus3.webpubsub.azure.com,🔰 节点选择 # halo:20314:28
+  - DOMAIN,production-copilot-host-eastasia.webpubsub.azure.com,🔰 节点选择 # halo:20315:28
+  - DOMAIN,production-copilot-host-austriaeast.webpubsub.azure.com,🔰 节点选择 # halo:20316:28
   - DOMAIN-SUFFIX,azure.com,Ⓜ️ 微软服务 # halo:29:29
   - DOMAIN-SUFFIX,azure.net,Ⓜ️ 微软服务 # halo:30:30
   - DOMAIN-SUFFIX,azureedge.net,Ⓜ️ 微软服务 # halo:31:31
@@ -144,6 +168,150 @@ rules:
   - DOMAIN-SUFFIX,visualstudio.com,Ⓜ️ 微软服务 # halo:86:86
   - DOMAIN-SUFFIX,windows-ppe.net,Ⓜ️ 微软服务 # halo:87:87
   - DOMAIN-SUFFIX,windows.com,Ⓜ️ 微软服务 # halo:88:88
+  - DOMAIN,mavenregistryv2prod.blob.core.windows.net,🔰 节点选择 # halo:20320:88
+  - DOMAIN,npmregistryv2prod.blob.core.windows.net,🔰 节点选择 # halo:20321:88
+  - DOMAIN,nugetregistryv2prod.blob.core.windows.net,🔰 节点选择 # halo:20322:88
+  - DOMAIN,rubygemsregistryv2prod.blob.core.windows.net,🔰 节点选择 # halo:20323:88
+  - DOMAIN,productionresultssa0.blob.core.windows.net,🔰 节点选择 # halo:20400:88
+  - DOMAIN,productionresultssa1.blob.core.windows.net,🔰 节点选择 # halo:20401:88
+  - DOMAIN,productionresultssa2.blob.core.windows.net,🔰 节点选择 # halo:20402:88
+  - DOMAIN,productionresultssa3.blob.core.windows.net,🔰 节点选择 # halo:20403:88
+  - DOMAIN,productionresultssa4.blob.core.windows.net,🔰 节点选择 # halo:20404:88
+  - DOMAIN,productionresultssa5.blob.core.windows.net,🔰 节点选择 # halo:20405:88
+  - DOMAIN,productionresultssa6.blob.core.windows.net,🔰 节点选择 # halo:20406:88
+  - DOMAIN,productionresultssa7.blob.core.windows.net,🔰 节点选择 # halo:20407:88
+  - DOMAIN,productionresultssa8.blob.core.windows.net,🔰 节点选择 # halo:20408:88
+  - DOMAIN,productionresultssa9.blob.core.windows.net,🔰 节点选择 # halo:20409:88
+  - DOMAIN,productionresultssa10.blob.core.windows.net,🔰 节点选择 # halo:20410:88
+  - DOMAIN,productionresultssa11.blob.core.windows.net,🔰 节点选择 # halo:20411:88
+  - DOMAIN,productionresultssa12.blob.core.windows.net,🔰 节点选择 # halo:20412:88
+  - DOMAIN,productionresultssa13.blob.core.windows.net,🔰 节点选择 # halo:20413:88
+  - DOMAIN,productionresultssa14.blob.core.windows.net,🔰 节点选择 # halo:20414:88
+  - DOMAIN,productionresultssa15.blob.core.windows.net,🔰 节点选择 # halo:20415:88
+  - DOMAIN,productionresultssa16.blob.core.windows.net,🔰 节点选择 # halo:20416:88
+  - DOMAIN,productionresultssa17.blob.core.windows.net,🔰 节点选择 # halo:20417:88
+  - DOMAIN,productionresultssa18.blob.core.windows.net,🔰 节点选择 # halo:20418:88
+  - DOMAIN,productionresultssa19.blob.core.windows.net,🔰 节点选择 # halo:20419:88
+  - DOMAIN,productionresultssa30.blob.core.windows.net,🔰 节点选择 # halo:20430:88
+  - DOMAIN,productionresultssa31.blob.core.windows.net,🔰 节点选择 # halo:20431:88
+  - DOMAIN,productionresultssa32.blob.core.windows.net,🔰 节点选择 # halo:20432:88
+  - DOMAIN,productionresultssa33.blob.core.windows.net,🔰 节点选择 # halo:20433:88
+  - DOMAIN,productionresultssa34.blob.core.windows.net,🔰 节点选择 # halo:20434:88
+  - DOMAIN,productionresultssa35.blob.core.windows.net,🔰 节点选择 # halo:20435:88
+  - DOMAIN,productionresultssa36.blob.core.windows.net,🔰 节点选择 # halo:20436:88
+  - DOMAIN,productionresultssa37.blob.core.windows.net,🔰 节点选择 # halo:20437:88
+  - DOMAIN,productionresultssa38.blob.core.windows.net,🔰 节点选择 # halo:20438:88
+  - DOMAIN,productionresultssa39.blob.core.windows.net,🔰 节点选择 # halo:20439:88
+  - DOMAIN,productionresultssa40.blob.core.windows.net,🔰 节点选择 # halo:20440:88
+  - DOMAIN,productionresultssa41.blob.core.windows.net,🔰 节点选择 # halo:20441:88
+  - DOMAIN,productionresultssa42.blob.core.windows.net,🔰 节点选择 # halo:20442:88
+  - DOMAIN,productionresultssa43.blob.core.windows.net,🔰 节点选择 # halo:20443:88
+  - DOMAIN,productionresultssa44.blob.core.windows.net,🔰 节点选择 # halo:20444:88
+  - DOMAIN,productionresultssa45.blob.core.windows.net,🔰 节点选择 # halo:20445:88
+  - DOMAIN,productionresultssa46.blob.core.windows.net,🔰 节点选择 # halo:20446:88
+  - DOMAIN,productionresultssa47.blob.core.windows.net,🔰 节点选择 # halo:20447:88
+  - DOMAIN,productionresultssa48.blob.core.windows.net,🔰 节点选择 # halo:20448:88
+  - DOMAIN,productionresultssa49.blob.core.windows.net,🔰 节点选择 # halo:20449:88
+  - DOMAIN,productionresultssa100.blob.core.windows.net,🔰 节点选择 # halo:20500:88
+  - DOMAIN,productionresultssa101.blob.core.windows.net,🔰 节点选择 # halo:20501:88
+  - DOMAIN,productionresultssa102.blob.core.windows.net,🔰 节点选择 # halo:20502:88
+  - DOMAIN,productionresultssa103.blob.core.windows.net,🔰 节点选择 # halo:20503:88
+  - DOMAIN,productionresultssa104.blob.core.windows.net,🔰 节点选择 # halo:20504:88
+  - DOMAIN,productionresultssa105.blob.core.windows.net,🔰 节点选择 # halo:20505:88
+  - DOMAIN,productionresultssa106.blob.core.windows.net,🔰 节点选择 # halo:20506:88
+  - DOMAIN,productionresultssa107.blob.core.windows.net,🔰 节点选择 # halo:20507:88
+  - DOMAIN,productionresultssa108.blob.core.windows.net,🔰 节点选择 # halo:20508:88
+  - DOMAIN,productionresultssa109.blob.core.windows.net,🔰 节点选择 # halo:20509:88
+  - DOMAIN,productionresultssa110.blob.core.windows.net,🔰 节点选择 # halo:20510:88
+  - DOMAIN,productionresultssa111.blob.core.windows.net,🔰 节点选择 # halo:20511:88
+  - DOMAIN,productionresultssa112.blob.core.windows.net,🔰 节点选择 # halo:20512:88
+  - DOMAIN,productionresultssa113.blob.core.windows.net,🔰 节点选择 # halo:20513:88
+  - DOMAIN,productionresultssa114.blob.core.windows.net,🔰 节点选择 # halo:20514:88
+  - DOMAIN,productionresultssa115.blob.core.windows.net,🔰 节点选择 # halo:20515:88
+  - DOMAIN,productionresultssa116.blob.core.windows.net,🔰 节点选择 # halo:20516:88
+  - DOMAIN,productionresultssa117.blob.core.windows.net,🔰 节点选择 # halo:20517:88
+  - DOMAIN,productionresultssa118.blob.core.windows.net,🔰 节点选择 # halo:20518:88
+  - DOMAIN,productionresultssa119.blob.core.windows.net,🔰 节点选择 # halo:20519:88
+  - DOMAIN,productionresultssa120.blob.core.windows.net,🔰 节点选择 # halo:20520:88
+  - DOMAIN,productionresultssa121.blob.core.windows.net,🔰 节点选择 # halo:20521:88
+  - DOMAIN,productionresultssa122.blob.core.windows.net,🔰 节点选择 # halo:20522:88
+  - DOMAIN,productionresultssa123.blob.core.windows.net,🔰 节点选择 # halo:20523:88
+  - DOMAIN,productionresultssa124.blob.core.windows.net,🔰 节点选择 # halo:20524:88
+  - DOMAIN,productionresultssa125.blob.core.windows.net,🔰 节点选择 # halo:20525:88
+  - DOMAIN,productionresultssa126.blob.core.windows.net,🔰 节点选择 # halo:20526:88
+  - DOMAIN,productionresultssa127.blob.core.windows.net,🔰 节点选择 # halo:20527:88
+  - DOMAIN,productionresultssa128.blob.core.windows.net,🔰 节点选择 # halo:20528:88
+  - DOMAIN,productionresultssa129.blob.core.windows.net,🔰 节点选择 # halo:20529:88
+  - DOMAIN,productionresultssa130.blob.core.windows.net,🔰 节点选择 # halo:20530:88
+  - DOMAIN,productionresultssa131.blob.core.windows.net,🔰 节点选择 # halo:20531:88
+  - DOMAIN,productionresultssa132.blob.core.windows.net,🔰 节点选择 # halo:20532:88
+  - DOMAIN,productionresultssa133.blob.core.windows.net,🔰 节点选择 # halo:20533:88
+  - DOMAIN,productionresultssa134.blob.core.windows.net,🔰 节点选择 # halo:20534:88
+  - DOMAIN,productionresultssa135.blob.core.windows.net,🔰 节点选择 # halo:20535:88
+  - DOMAIN,productionresultssa136.blob.core.windows.net,🔰 节点选择 # halo:20536:88
+  - DOMAIN,productionresultssa137.blob.core.windows.net,🔰 节点选择 # halo:20537:88
+  - DOMAIN,productionresultssa138.blob.core.windows.net,🔰 节点选择 # halo:20538:88
+  - DOMAIN,productionresultssa139.blob.core.windows.net,🔰 节点选择 # halo:20539:88
+  - DOMAIN,productionresultssa140.blob.core.windows.net,🔰 节点选择 # halo:20540:88
+  - DOMAIN,productionresultssa141.blob.core.windows.net,🔰 节点选择 # halo:20541:88
+  - DOMAIN,productionresultssa142.blob.core.windows.net,🔰 节点选择 # halo:20542:88
+  - DOMAIN,productionresultssa143.blob.core.windows.net,🔰 节点选择 # halo:20543:88
+  - DOMAIN,productionresultssa144.blob.core.windows.net,🔰 节点选择 # halo:20544:88
+  - DOMAIN,productionresultssa145.blob.core.windows.net,🔰 节点选择 # halo:20545:88
+  - DOMAIN,productionresultssa146.blob.core.windows.net,🔰 节点选择 # halo:20546:88
+  - DOMAIN,productionresultssa147.blob.core.windows.net,🔰 节点选择 # halo:20547:88
+  - DOMAIN,productionresultssa148.blob.core.windows.net,🔰 节点选择 # halo:20548:88
+  - DOMAIN,productionresultssa149.blob.core.windows.net,🔰 节点选择 # halo:20549:88
+  - DOMAIN,productionresultssa150.blob.core.windows.net,🔰 节点选择 # halo:20550:88
+  - DOMAIN,productionresultssa151.blob.core.windows.net,🔰 节点选择 # halo:20551:88
+  - DOMAIN,productionresultssa152.blob.core.windows.net,🔰 节点选择 # halo:20552:88
+  - DOMAIN,productionresultssa153.blob.core.windows.net,🔰 节点选择 # halo:20553:88
+  - DOMAIN,productionresultssa154.blob.core.windows.net,🔰 节点选择 # halo:20554:88
+  - DOMAIN,productionresultssa155.blob.core.windows.net,🔰 节点选择 # halo:20555:88
+  - DOMAIN,productionresultssa156.blob.core.windows.net,🔰 节点选择 # halo:20556:88
+  - DOMAIN,productionresultssa157.blob.core.windows.net,🔰 节点选择 # halo:20557:88
+  - DOMAIN,productionresultssa158.blob.core.windows.net,🔰 节点选择 # halo:20558:88
+  - DOMAIN,productionresultssa159.blob.core.windows.net,🔰 节点选择 # halo:20559:88
+  - DOMAIN,productionresultssa160.blob.core.windows.net,🔰 节点选择 # halo:20560:88
+  - DOMAIN,productionresultssa161.blob.core.windows.net,🔰 节点选择 # halo:20561:88
+  - DOMAIN,productionresultssa162.blob.core.windows.net,🔰 节点选择 # halo:20562:88
+  - DOMAIN,productionresultssa163.blob.core.windows.net,🔰 节点选择 # halo:20563:88
+  - DOMAIN,productionresultssa164.blob.core.windows.net,🔰 节点选择 # halo:20564:88
+  - DOMAIN,productionresultssa165.blob.core.windows.net,🔰 节点选择 # halo:20565:88
+  - DOMAIN,productionresultssa166.blob.core.windows.net,🔰 节点选择 # halo:20566:88
+  - DOMAIN,productionresultssa167.blob.core.windows.net,🔰 节点选择 # halo:20567:88
+  - DOMAIN,productionresultssa168.blob.core.windows.net,🔰 节点选择 # halo:20568:88
+  - DOMAIN,productionresultssa169.blob.core.windows.net,🔰 节点选择 # halo:20569:88
+  - DOMAIN,productionresultssa170.blob.core.windows.net,🔰 节点选择 # halo:20570:88
+  - DOMAIN,productionresultssa171.blob.core.windows.net,🔰 节点选择 # halo:20571:88
+  - DOMAIN,productionresultssa172.blob.core.windows.net,🔰 节点选择 # halo:20572:88
+  - DOMAIN,productionresultssa173.blob.core.windows.net,🔰 节点选择 # halo:20573:88
+  - DOMAIN,productionresultssa174.blob.core.windows.net,🔰 节点选择 # halo:20574:88
+  - DOMAIN,productionresultssa175.blob.core.windows.net,🔰 节点选择 # halo:20575:88
+  - DOMAIN,productionresultssa176.blob.core.windows.net,🔰 节点选择 # halo:20576:88
+  - DOMAIN,productionresultssa177.blob.core.windows.net,🔰 节点选择 # halo:20577:88
+  - DOMAIN,productionresultssa178.blob.core.windows.net,🔰 节点选择 # halo:20578:88
+  - DOMAIN,productionresultssa179.blob.core.windows.net,🔰 节点选择 # halo:20579:88
+  - DOMAIN,productionresultssa180.blob.core.windows.net,🔰 节点选择 # halo:20580:88
+  - DOMAIN,productionresultssa181.blob.core.windows.net,🔰 节点选择 # halo:20581:88
+  - DOMAIN,productionresultssa182.blob.core.windows.net,🔰 节点选择 # halo:20582:88
+  - DOMAIN,productionresultssa183.blob.core.windows.net,🔰 节点选择 # halo:20583:88
+  - DOMAIN,productionresultssa184.blob.core.windows.net,🔰 节点选择 # halo:20584:88
+  - DOMAIN,productionresultssa185.blob.core.windows.net,🔰 节点选择 # halo:20585:88
+  - DOMAIN,productionresultssa186.blob.core.windows.net,🔰 节点选择 # halo:20586:88
+  - DOMAIN,productionresultssa187.blob.core.windows.net,🔰 节点选择 # halo:20587:88
+  - DOMAIN,productionresultssa188.blob.core.windows.net,🔰 节点选择 # halo:20588:88
+  - DOMAIN,productionresultssa189.blob.core.windows.net,🔰 节点选择 # halo:20589:88
+  - DOMAIN,productionresultssa190.blob.core.windows.net,🔰 节点选择 # halo:20590:88
+  - DOMAIN,productionresultssa191.blob.core.windows.net,🔰 节点选择 # halo:20591:88
+  - DOMAIN,productionresultssa192.blob.core.windows.net,🔰 节点选择 # halo:20592:88
+  - DOMAIN,productionresultssa193.blob.core.windows.net,🔰 节点选择 # halo:20593:88
+  - DOMAIN,productionresultssa194.blob.core.windows.net,🔰 节点选择 # halo:20594:88
+  - DOMAIN,productionresultssa195.blob.core.windows.net,🔰 节点选择 # halo:20595:88
+  - DOMAIN,productionresultssa196.blob.core.windows.net,🔰 节点选择 # halo:20596:88
+  - DOMAIN,productionresultssa197.blob.core.windows.net,🔰 节点选择 # halo:20597:88
+  - DOMAIN,productionresultssa198.blob.core.windows.net,🔰 节点选择 # halo:20598:88
+  - DOMAIN,productionresultssa199.blob.core.windows.net,🔰 节点选择 # halo:20599:88
   - DOMAIN-SUFFIX,windows.net,Ⓜ️ 微软服务 # halo:89:89
   - DOMAIN-SUFFIX,windowsazure.com,Ⓜ️ 微软服务 # halo:90:90
   - DOMAIN-SUFFIX,windowsupdate.com,Ⓜ️ 微软服务 # halo:91:91
@@ -9437,6 +9605,8 @@ rules:
   - DOMAIN-KEYWORD,discord,📲 Steam # halo:9353:9353
   - DOMAIN-KEYWORD,apache,📲 Steam # halo:9354:9354
   - DOMAIN-KEYWORD,xeondev,📲 Steam # halo:9355:9355
+  - DOMAIN,docker.pkg.github.com,🔰 节点选择 # halo:20305:9355
+  - DOMAIN,docker-proxy.pkg.github.com,🔰 节点选择 # halo:20306:9355
   - DOMAIN-KEYWORD,docker,📲 Steam # halo:9356:9356
   - DOMAIN-KEYWORD,hkpl.gov.hk,📲 Steam # halo:9357:9357
   - DOMAIN-KEYWORD,x.com,📲 Steam # halo:9358:9358
@@ -9795,6 +9965,11 @@ rules:
   - DOMAIN-SUFFIX,aka.ms,🔰 节点选择 # halo:9714:9714
   - DOMAIN-SUFFIX,github.blog,🔰 节点选择 # halo:9715:9715
   - DOMAIN-SUFFIX,github.com,🔰 节点选择 # halo:9716:9716
+  - DOMAIN-SUFFIX,github.dev,🔰 节点选择 # halo:20300:9716
+  - DOMAIN-SUFFIX,githubapp.com,🔰 节点选择 # halo:20301:9716
+  - DOMAIN-SUFFIX,githubcopilot.com,🔰 节点选择 # halo:20302:9716
+  - DOMAIN-SUFFIX,githubstatus.com,🔰 节点选择 # halo:20303:9716
+  - DOMAIN,default.exp-tas.com,🔰 节点选择 # halo:20304:9716
   - DOMAIN-SUFFIX,python.org,🔰 节点选择 # halo:9717:9717
   - DOMAIN-SUFFIX,crates.io,🔰 节点选择 # halo:9718:9718
   - DOMAIN-SUFFIX,github.io,🔰 节点选择 # halo:9719:9719
