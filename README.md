@@ -11,8 +11,8 @@
 | [v2ray-routing-rules-public](https://github.com/heycmm/v2ray-routing-rules-public) | 社区公开规则源 |
 
 
-- [`rules.md`](rules.md)（[纯文本](https://raw.githubusercontent.com/heycmm/v2ray-routing-rules-public/main/rules.md)）：社区维护的 Mihomo / OpenClash 规则，含可选 PlayStation 前置组。
-- [`core.list`](core.list) 和 [`enterprise.list`](enterprise.list)：独立的 Google Antigravity 专项，支持 Mihomo、V2Ray 和 Xray。
+- [`rules.md`](rules.md)（[纯文本](https://raw.githubusercontent.com/heycmm/v2ray-routing-rules-public/main/rules.md)）：社区维护的 Mihomo / OpenClash 规则，包括 GitHub、Copilot、Actions、Packages 和 Google 远程服务，含可选 PlayStation 前置组。
+- [`core.list`](core.list) 和 [`enterprise.list`](enterprise.list)：独立的 Google Antigravity、Chrome 远程桌面及 WebRTC 域名规则，支持 Mihomo、V2Ray 和 Xray。
 - [`SOURCES.md`](SOURCES.md)：来源和上游数据入口。不提供代理节点、凭据和完整订阅。
 
 ## Mihomo / OpenClash
@@ -38,9 +38,9 @@ python3 export_mihomo.py --playstation > rules-ps.generated.yaml
 
 `GEOIP,CN` 需要可用的 GeoIP 数据。可按需从 [Loyalsoldier 发布页](https://github.com/Loyalsoldier/v2ray-rules-dat/releases) 独立获取 GeoIP/GeoSite；本仓库不打包这些文件。切换前运行 `mihomo -t -f candidate.yaml` 检查合并后的完整配置，并用新连接核对命中规则。
 
-## Google Antigravity：Mihomo / V2Ray / Xray
+## Google Antigravity 与远程桌面
 
-普通客户端用 `core.list`；企业区域与 mTLS 端点通过 `--enterprise` 加入。把示例中的 `PROXY` 或 `proxy` 换成已有策略组名或出站标签。脚本只读取原配置。
+普通客户端用 `core.list`。企业区域与 mTLS 端点通过 `--enterprise` 加入。把示例中的 `PROXY` 或 `proxy` 换成已有策略组名或出站标签。脚本只读取原配置。
 
 ```sh
 python3 rules.py mihomo --target PROXY
@@ -49,6 +49,8 @@ python3 rules.py v2ray --target proxy --enterprise --config config.json > candid
 xray run -test -c candidate.json
 # 使用 V2Fly 时：v2ray test -c candidate.json
 ```
+
+域名规则只对内核能识别出主机名的连接生效。WebRTC 可能直接连接对端 IP，实际通话或桌面连接还取决于客户端是否接管 UDP 和网络是否允许转发。
 
 ## 一起维护
 

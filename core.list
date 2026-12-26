@@ -1,4 +1,4 @@
-# Google Antigravity sign-in, model APIs, web assets, remote control and CLI updates.
+# Google Antigravity sign-in, model APIs, web assets and updates.
 DOMAIN-SUFFIX,antigravity.google
 DOMAIN,accounts.google.com
 DOMAIN,oauth2.googleapis.com
@@ -15,4 +15,20 @@ DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
 DOMAIN,www.gstatic.com
 DOMAIN,fonts.googleapis.com
 DOMAIN,fonts.gstatic.com
+DOMAIN,auth.cloud.google
+DOMAIN,identitytoolkit.googleapis.com
+DOMAIN,securetoken.googleapis.com
+DOMAIN,clientaicode.googleapis.com
+DOMAIN,ssl.gstatic.com
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-ide-auto-updater-974169037036.us-central1.run.app
+# Chrome Remote Desktop signaling and Google WebRTC service hosts.
+DOMAIN,remotedesktop.google.com
+DOMAIN,remotedesktop-pa.googleapis.com
+DOMAIN,instantmessaging-pa.googleapis.com
+DOMAIN,instantmessaging-pa.clients6.google.com
 DOMAIN,stun.l.google.com
+DOMAIN,stun1.l.google.com
+DOMAIN,stun2.l.google.com
+DOMAIN,stun3.l.google.com
+DOMAIN,stun4.l.google.com
